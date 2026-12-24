@@ -2,7 +2,7 @@
 
 # Michael Boiman
 
-### Freelance Quality Engineer & AI Architect · Frankfurt am Main
+### Freelance senior quality engineer: test automation, performance testing, AI systems
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1400&center=true&vCenter=true&width=760&height=40&lines=Quality+engineering+%C3%97+AI+architecture;Agents+with+gates+and+evidence;open-bridge+%C2%B7+A2A+agents+%C2%B7+lab-bench" alt="Quality engineering × AI architecture" />
 
@@ -11,7 +11,7 @@
 [![CV](https://img.shields.io/badge/CV-English-1f6feb?style=flat-square)](https://michael.boiman.net/cv/en/)
 [![Lebenslauf](https://img.shields.io/badge/Lebenslauf-Deutsch-1f6feb?style=flat-square)](https://michael.boiman.net/cv/de/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mboiman-0A66C2?style=flat-square)](https://www.linkedin.com/in/mboiman/)
-[![Email](https://img.shields.io/badge/mboiman%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mboiman@gmail.com)
+[![Email](https://img.shields.io/badge/michael%40boiman.net-D14836?style=flat-square)](mailto:michael@boiman.net)
 
 </div>
 
@@ -69,9 +69,9 @@ Its [agent card](https://mboiman.bks-lab.com/.well-known/agent-card.json) lists 
 |---|---|---|
 | since 06/2025 | [LLM Infrastructure Architect & Automation Engineer](https://michael.boiman.net/cv/en/#exp-bks-llm-infra) | Own firm, internal R&D |
 | since 04/2026 | [AI Assistant for Patient Requests on AWS Bedrock (EU)](https://michael.boiman.net/cv/en/#exp-bedrock-praxis) | Healthcare, medical practice |
-| 09/2026-10/2026 | [AI Test Automation Engineer · Building the AI Test Automation Process](https://michael.boiman.net/cv/en/#exp-kion) | Industrial group, customer portal |
-| 09/2025-09/2026 | [Senior Quality Engineer · Test Automation and Monitoring](https://michael.boiman.net/cv/en/#exp-tuev-sued) | Testing and certification, medical devices |
-| 08/2021-05/2025 | [Platform Quality Architect (CI/CD, Monitoring, Automation)](https://michael.boiman.net/cv/en/#exp-dvag) | Financial services |
+| 09/2026-10/2026 | [AI Test Automation Engineer · AI-assisted Test Automation](https://michael.boiman.net/cv/en/#exp-customer-portal) | Industrial group, customer portal |
+| 09/2025-09/2026 | [Senior Quality Engineer · Test Automation and Monitoring](https://michael.boiman.net/cv/en/#exp-certification) | Testing and certification, medical devices |
+| 08/2021-05/2025 | [Platform Quality Architect (CI/CD, Monitoring, Automation)](https://michael.boiman.net/cv/en/#exp-financial-services) | Financial services |
 | 01/2024-04/2025 | [Technical Lead & AI Automation Architect](https://michael.boiman.net/cv/en/#exp-bks-ai-automation) | Client in the digital economy |
 
 <details>
@@ -82,11 +82,11 @@ Its [agent card](https://mboiman.bks-lab.com/.well-known/agent-card.json) lists 
 | 07/2024-01/2025 | [AI-driven QA Environment for Energy Infrastructure](https://michael.boiman.net/cv/en/#exp-akkuswap) | Energy startup |
 | 04/2023-04/2024 | [AI Engineering Lead & ML Solutions Architect](https://michael.boiman.net/cv/en/#exp-ai-engineering-lead) | Publishing house |
 | 06/2021-08/2021 | [Founder of a QA consultancy and a quality engineering community](https://michael.boiman.net/cv/en/#exp-boiman-solutions) | Own firm |
-| 01/2017-05/2021 | [DevOps Quality Lead & Dashboard Architect](https://michael.boiman.net/cv/en/#exp-db-vertrieb) | Rail, sales |
-| 09/2015-01/2017 | [Performance Engineering Lead & Test Architect](https://michael.boiman.net/cv/en/#exp-db-systel) | Rail, IT services |
-| 04/2015-09/2015 | [Senior iOS Developer & Mobile Architect](https://michael.boiman.net/cv/en/#exp-telekom) | Telecommunications |
-| 05/2009-03/2015 | [Quality Assurance Lead & Test Automation Architect](https://michael.boiman.net/cv/en/#exp-siemens) | Industrial technology |
-| 03/2009-05/2009 | [Performance Test Engineer & Load Testing Specialist](https://michael.boiman.net/cv/en/#exp-ing-diba) | Banking |
+| 01/2017-05/2021 | [DevOps Quality Lead & Dashboard Architect](https://michael.boiman.net/cv/en/#exp-rail-ticketing) | Rail, sales |
+| 09/2015-01/2017 | [Performance Engineering Lead & Test Architect](https://michael.boiman.net/cv/en/#exp-rail-it) | Rail, IT services |
+| 04/2015-09/2015 | [Senior iOS Developer & Mobile Architect](https://michael.boiman.net/cv/en/#exp-telecom-app) | Telecommunications |
+| 05/2009-03/2015 | [Quality Assurance Lead & Test Automation Architect](https://michael.boiman.net/cv/en/#exp-industry-group) | Industrial technology |
+| 03/2009-05/2009 | [Performance Test Engineer & Load Testing Specialist](https://michael.boiman.net/cv/en/#exp-online-banking) | Banking |
 | 09/2005-12/2008 | [Performance Test Engineer & Quality Consultant](https://michael.boiman.net/cv/en/#exp-consulting-2006-2008) | QA consultancy, freelance |
 
 </details>
@@ -120,18 +120,18 @@ Its [agent card](https://mboiman.bks-lab.com/.well-known/agent-card.json) lists 
 
 | Area | Skills |
 |---|---|
-| **Quality Engineering** | Quality Engineering · Specification & Verification Design · Playwright · Behave / pytest (BDD) · Cucumber/Gauge · JMeter · Gatling |
+| **Quality Engineering** | Test management & test strategy · Load & performance testing · Specification & Verification Design · Playwright · Accessibility (axe-core, Lighthouse) · Selenium / Cypress / Appium · Behave / pytest (BDD) · Cucumber/Gauge · JMeter · LoadRunner (VuGen, Web HTTP/HTML, TruClient, Citrix) · SoapUI · Karate / Pact · Spring Cloud Contract · Jira with Zephyr / Xray, Confluence · HP ALM / Quality Center / UFT · Gatling |
 | **AI & Agents** | Claude Code (Skills, Hooks, MCP) · Agent Harness Engineering · LLMs (Claude, Gemini, GPT) · Local LLMs (vLLM, Ollama) · LLM Evaluation & Benchmarks · Hugging Face (Spaces, Datasets) · Agent Orchestration (MCP & A2A) · a2a-sdk & Agent Cards · Google ADK · LangChain · AWS Bedrock (Claude, EU) |
-| **Delivery & Automation** | Python · TypeScript · FastAPI · JSON-RPC 2.0 & SSE · CI/CD · Docker & Container · REST APIs · Agile (Scrum/Kanban) |
-| **Platform & Monitoring** | Peppol/E-Invoicing (EN 16931) · Azure Functions · Azure DevOps · Azure Monitor & KQL · Cloudflare (Workers, Pages, R2) · Microsoft 365 / Exchange Online · Grafana · Elasticsearch · Kibana · OpenTelemetry / OTLP |
-| **More** | Camunda / BPMN · Java (Maven, Gradle) · Google Cloud · VMware · PowerShell · LoadRunner (VuGen, Web HTTP/HTML, TruClient, Citrix) · SoapUI · Jira with Zephyr / Xray · Dynatrace · Jenkins · Instana |
+| **Delivery & Automation** | Python · TypeScript · FastAPI · JSON-RPC 2.0 & SSE · CI/CD (GitLab CI, GitHub Actions) · Docker & Container · Kubernetes / Helm · REST APIs · Agile (Scrum/Kanban) |
+| **Platform & Monitoring** | Peppol/E-Invoicing (EN 16931) · Azure Functions · Azure DevOps · Azure Monitor & KQL · Cloudflare (Workers, Pages, R2) · Microsoft 365 / Exchange Online · Grafana · Elasticsearch · Kibana / Graylog · OpenTelemetry / OTLP · Messaging (Azure Service Bus, MQ, JMS) |
+| **More** | Camunda / BPMN · Java / Kotlin (Maven, Gradle) · Google Cloud · VMware · PowerShell · Bash / Shell Scripting · Linux · SQL (PostgreSQL, Oracle, DB2, MS SQL Server) · Dynatrace · Jenkins · Instana |
 
 </details>
 
 ## Education
 
 - **Diploma in Computer Science (UAS)**, Cologne University of Applied Sciences, Gummersbach (2000-2005)
-- **ISTQB Certified Tester** (2005)
+- **ISTQB Certified Tester, Foundation Level** (2006)
 - **Certified Dynatrace Diagnostics Basic Training** (2007)
 
 Languages: German (native), English (fluent (c1))
