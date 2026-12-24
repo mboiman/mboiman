@@ -19,7 +19,7 @@
 
 I'm a freelance quality engineer and AI architect in Frankfurt. Quality engineering and AI architecture run in parallel for me, not one after the other: the testing discipline is the reason my agents have gates and evidence instead of acting blind.
 
-My background is enterprise quality engineering: test automation, performance engineering and quality dashboards in transport, financial services, industry and certification. Today I build agent systems, measure which models carry a task, and build and operate e-invoicing services in production.
+My background is enterprise quality engineering: test automation, performance engineering and quality dashboards in transport, financial services, industry and certification. Today I work on agent systems, measure which models carry a task, and work with my team at BKS-Lab on e-invoicing services in production.
 
 ## What I'm working on
 
